@@ -171,7 +171,6 @@ function SGESUpdater.CheckForUpdates(URL)
 
     SGESUpdater.BaseURL = URL
 
-    print("[SGES Updater] Checking updates at " .. SGESUpdater.BaseURL)
     print("[SGES Updater] Checking updates online")
 
     SGESUpdater.UpdateAvailable = false
@@ -372,9 +371,11 @@ function SGESUpdater.InstallUpdates(Update_backup)
 
         local url =
             SGESUpdater.BaseURL ..
-            "/" ..
+            "/SGES/" ..
             SGESUpdater.EncodeURL(f.remote)
 
+        --~ print("BaseURL      : ".. SGESUpdater.BaseURL)
+        --~ print("REMOTE      : ".. f.remote)
         print("URL      : "..url)
         print("LOCAL    : "..f.localfile)
 
