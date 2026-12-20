@@ -8,7 +8,7 @@ Documentation/More_documentation/Marshaller_and_pushback_manual.pdf|1648064
 Documentation/More_documentation/Vehicles_credits.pdf|244562
 Documentation/More_documentation/Visual_docking_system_manual.pdf|332394
 Documentation/SGES_NG_manual.pdf|1844519
-Documentation/SGES_changelog.txt|4476
+Documentation/SGES_changelog.txt|4769
 lin_x64/readme.txt|2297
 lin_x64/SGES.xpl|1449712
 Fonts/Sources|1356
@@ -43,7 +43,7 @@ Scripts/Simple_Ground_Equipment_and_Services/In_flight_refueler/particles/heat_b
 Scripts/Simple_Ground_Equipment_and_Services/In_flight_refueler/Refueler_Normal.png|1631464
 Scripts/Simple_Ground_Equipment_and_Services/In_flight_refueler/Refueler.dds|699216
 Scripts/Simple_Ground_Equipment_and_Services/In_flight_refueler/Refueler.obj|612771
-Scripts/Simple_Ground_Equipment_and_Services/Simple_Ground_Equipment_and_Services_Updater.lua|9694
+Scripts/Simple_Ground_Equipment_and_Services/Simple_Ground_Equipment_and_Services_Updater.lua|9893
 Scripts/Simple_Ground_Equipment_and_Services/global_stand_coordinates.cache|7055496
 Scripts/Simple_Ground_Equipment_and_Services/Front_line_profiles/Normandy-1944.txt|223
 Scripts/Simple_Ground_Equipment_and_Services/Front_line_profiles/Custom-1.txt|89
