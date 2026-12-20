@@ -5,6 +5,14 @@ Your Hoppie ACARS logon code can be added in the game to retrieve the ATIS.
 You can also add it here: X-Plane 12/Resources/plugins/SGES/Scripts/Simple_Ground_Equipment_and_Services/aircraft_optional_profiles/SGES_USER_CONFIG.lua
 Like this: SGES_hoppie_logon = "<my_hoppie_code>"
 
+
+Version NG 1.3 - Dec. 2026,20
+=============================
+- Added the CV 9 Essex aircraft carrier as a static aircraft and as a dynamic vehicle, provided you buy Grey Ghost F-6F Hellcat for X-Plane 12, and copy the vessel in the SGES folders.
+- Enabled the SGES NG updater
+- Housekeeping
+
+
 Version NG 1.2 - Dec. 2026,8
 =============================
 - Updated the sound handling, now on X-Plane UI channel - MacOS/Linux/Windows plugins all updated (only developped and tested on Linux)
