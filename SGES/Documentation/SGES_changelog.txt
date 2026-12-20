@@ -1,0 +1,42 @@
+Simple Ground Equipment and Services New Generation (SGES NG) change log
+=======================================================================
+
+Your Hoppie ACARS logon code can be added in the game to retrieve the ATIS.
+You can also add it here: X-Plane 12/Resources/plugins/SGES/Scripts/Simple_Ground_Equipment_and_Services/aircraft_optional_profiles/SGES_USER_CONFIG.lua
+Like this: SGES_hoppie_logon = "<my_hoppie_code>"
+
+Version NG 1.2 - Dec. 2026,8
+=============================
+- Updated the sound handling, now on X-Plane UI channel - MacOS/Linux/Windows plugins all updated (only developped and tested on Linux)
+- Enabled the Felis 747-200 automated crew in SGES NG
+- Allowed to manually open and close the cargo door using the door unlock levers and control panel manipulators in the DWS ATR-76.
+
+Version NG 1.1 - Nov. 2026,22
+=============================
+- Changed MacOS plugins : default plugin is now ARM64, Intel plugin stays available for manual install.
+- Changed MacOS plugins : now detects Mach-O file system path grammar
+- Slight ground services changes for edge cases
+
+Version NG 1.0 - Nov. 2026,15
+=============================
+- SGES NG initial compilation, based on SGES 81.4
+- Added support for the P2V7 Neptune
+- SGES NG is not SGES.
+- Made with simple ground equipment interactions in mind
+- I'd like to take the opportunity to say thank you.
+    Thank you first to the FlyWithLua developers, who made possible SGES by offering an execution environment for Lua scripts, able to interact with X-Plane. Thank you !
+    Thank you also to the community and people who have supported, or contributed to my work. Some contributors come to my mind. Alpeggio, juanik0, helodriver89, paulmort, Highbrow, all provided assets like frigates and aircraft carriers, or wheeled vehicles. Also, thanks to MisterX licensing terms, I was able to use the MrX library in the scenery too. Lately Rackham RPL and his Sim Load Manager provided interesting insights and discussion via the private messaging.
+    While not perfect, it gained 88 reviews, for a final mark of 4.5/5 stars.
+    The last review by an user was :
+    What a Gem of a plugin. No fuss, No mess, does what I hoped and much more, and is very straight forward to use with almost any aircraft. I like the way it adjust the objects for Military and Bush aircraft so as to be appropriate to the type of aircraft. I bought a Payware ground services addon recently, but this does pretty much everything that does, but without a lot of that ones operational limitations. Shame I didn't discover it earlier. Thanks very much for this.
+    So, thanks you all for that !
+    It was a thrilling experience and a lot of fun for me to design that, improve my limited skills, and share that freely with the community.
+- From now on, I have decided to reduce my dependency to external software.
+    Until now, SGES was a collection of scripts depending of and running in a third-party execution environment made for X-Plane.
+    I'd like to introduce Simple Ground Equipment and Services - New generation (SGES NG).
+    Compiled today for GNU/Linux and MS Windows a plugin written from scratch by me, which supports previous SGES files.
+    It's the same principle that you came to love, all the same features from SGES are here again in SGES NG.
+    The installation is simple, easier than ever : there is no need to install a third party any more. The maintenance is therefore reduced both for me and for the users.
+    An updater is included, precluding the use of another third party for incremental updates.
+    An AI assistant was tested to speed up the migration process from SGES to SGES NG (but that was far from a fully automatic conversion). However the heart of SGES NG is still hand written. We still intend to provide updates and changes at a human acceptable pace now that the migration is achieved. We want to avoid the usage of AI to limit the risk of aggravating the global climate change and to avoid putting undue pressure on natural resources. Unlike in the 20th century, we people of the 21st century know that they are precious, and limited, and endangered.
+    Also, I changed the license. SGES was a free software. Not so for SGES NG. No permission is granted to use, copy, reproduce, modify, adapt, distribute, publish, sublicense, sell, or commercially exploit any part of SGES NG. Unauthorized use, reproduction, redistribution, modification, or derivative works are strictly prohibited.
