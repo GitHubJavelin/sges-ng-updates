@@ -172,6 +172,7 @@ function SGESUpdater.CheckForUpdates(URL)
     SGESUpdater.BaseURL = URL
 
     print("[SGES Updater] Checking updates at " .. SGESUpdater.BaseURL)
+    print("[SGES Updater] Checking updates online")
 
     SGESUpdater.UpdateAvailable = false
     SGESUpdater.FilesToUpdate = {}
@@ -222,10 +223,15 @@ function SGESUpdater.CheckForUpdates(URL)
             return
         end
 
-        local localpath =
-            SCRIPT_DIRECTORY .. filepath:gsub("^Scripts/","")
+        --~ local localpath =
+            --~ SCRIPT_DIRECTORY .. filepath:gsub("^Scripts/","")
+        
+        local localpath = SCRIPT_DIRECTORY:gsub("Scripts/","") .. filepath
+
+        
 
         if localpath then
+            --~ print("FOUND : "..localpath)
 
             local localsize =
                 SGESUpdater.GetFileSize(localpath)
